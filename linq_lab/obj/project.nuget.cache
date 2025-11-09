@@ -1,0 +1,10 @@
+{
+  "version": 2,
+  "dgSpecHash": "BR8Pul9Fjb4=",
+  "success": true,
+  "projectFilePath": "C:\\Users\\Liza\\Desktop\\ITMO\\pl\\PL_tmdb\\PL_tmdb\\PL_tmdb.csproj",
+  "expectedPackageFiles": [
+    "C:\\Users\\Liza\\.nuget\\packages\\csvhelper\\33.1.0\\csvhelper.33.1.0.nupkg.sha512"
+  ],
+  "logs": []
+}

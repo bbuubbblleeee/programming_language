@@ -1,0 +1,17 @@
+C:\Users\Liza\Desktop\ITMO\pl\PL_tmdb\PL_tmdb\bin\Debug\net8.0\PL_tmdb.exe
+C:\Users\Liza\Desktop\ITMO\pl\PL_tmdb\PL_tmdb\bin\Debug\net8.0\PL_tmdb.deps.json
+C:\Users\Liza\Desktop\ITMO\pl\PL_tmdb\PL_tmdb\bin\Debug\net8.0\PL_tmdb.runtimeconfig.json
+C:\Users\Liza\Desktop\ITMO\pl\PL_tmdb\PL_tmdb\bin\Debug\net8.0\PL_tmdb.dll
+C:\Users\Liza\Desktop\ITMO\pl\PL_tmdb\PL_tmdb\bin\Debug\net8.0\PL_tmdb.pdb
+C:\Users\Liza\Desktop\ITMO\pl\PL_tmdb\PL_tmdb\bin\Debug\net8.0\CsvHelper.dll
+C:\Users\Liza\Desktop\ITMO\pl\PL_tmdb\PL_tmdb\obj\Debug\net8.0\PL_tmdb.csproj.AssemblyReference.cache
+C:\Users\Liza\Desktop\ITMO\pl\PL_tmdb\PL_tmdb\obj\Debug\net8.0\PL_tmdb.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Liza\Desktop\ITMO\pl\PL_tmdb\PL_tmdb\obj\Debug\net8.0\PL_tmdb.AssemblyInfoInputs.cache
+C:\Users\Liza\Desktop\ITMO\pl\PL_tmdb\PL_tmdb\obj\Debug\net8.0\PL_tmdb.AssemblyInfo.cs
+C:\Users\Liza\Desktop\ITMO\pl\PL_tmdb\PL_tmdb\obj\Debug\net8.0\PL_tmdb.csproj.CoreCompileInputs.cache
+C:\Users\Liza\Desktop\ITMO\pl\PL_tmdb\PL_tmdb\obj\Debug\net8.0\PL_tmdb.csproj.Up2Date
+C:\Users\Liza\Desktop\ITMO\pl\PL_tmdb\PL_tmdb\obj\Debug\net8.0\PL_tmdb.dll
+C:\Users\Liza\Desktop\ITMO\pl\PL_tmdb\PL_tmdb\obj\Debug\net8.0\refint\PL_tmdb.dll
+C:\Users\Liza\Desktop\ITMO\pl\PL_tmdb\PL_tmdb\obj\Debug\net8.0\PL_tmdb.pdb
+C:\Users\Liza\Desktop\ITMO\pl\PL_tmdb\PL_tmdb\obj\Debug\net8.0\PL_tmdb.genruntimeconfig.cache
+C:\Users\Liza\Desktop\ITMO\pl\PL_tmdb\PL_tmdb\obj\Debug\net8.0\ref\PL_tmdb.dll
